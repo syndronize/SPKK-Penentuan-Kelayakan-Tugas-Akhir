@@ -16,10 +16,10 @@ class BelumLogin
      */
     public function handle(Request $request, Closure $next)
     {
-        if(!session()->has('id_user')){
+        if (!session()->has('id_user')) {
             return $next($request);
-        }else{
-            return redirect("/welcome")->with("message","Selamat Datang!!!");;
+        } else {
+            return redirect("/home")->with("message", "Selamat Datang!!!");;
         }
     }
 }

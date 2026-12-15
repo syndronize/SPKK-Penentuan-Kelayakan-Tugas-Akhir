@@ -10,7 +10,7 @@ class TaModel extends Model
     public $timestamps =  false;
     protected $table = "tb_ta";
     protected $primaryKey = "id_ta";
-    protected $fillable =[
+    protected $fillable = [
         'id_user',
         'judul_ta',
         'tema_ta',
@@ -21,7 +21,15 @@ class TaModel extends Model
         'metodologi_ta',
         'matakuliah_ta',
         'penelitian_ta',
-        'ipk_ta',
+        'kategori_ta',
+        'ip1_ta',
+        'ip2_ta',
+        'ip3_ta',
+        'ip4_ta',
+        'ip5_ta',
+        'ip6_ta',
+        'ip7_ta',
+        'ip_rata_ta',
         'nilai_final_kriteria_wp',
         'nilai_final_kriteria_saw'
     ];

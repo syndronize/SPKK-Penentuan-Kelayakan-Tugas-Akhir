@@ -48,10 +48,13 @@
 <script>
     // Replace the <textarea id="konten"> with a CKEditor 4
     // instance, using default configuration.
-    CKEDITOR.replace('deskripsi_proyek');
-    CKEDITOR.replace('latar_belakang_proyek');
-    CKEDITOR.replace('tujuan_penelitian_proyek');
-    CKEDITOR.replace('rumusan_masalah_proyek');
-    CKEDITOR.replace('metodologi_proyek');
-    CKEDITOR.replace('penelitian_proyek');
+    CKEDITOR.replace('deskripsi_ta');
+    CKEDITOR.replace('latar_belakang_ta');
+    CKEDITOR.replace('tujuan_penelitian_ta');
+    CKEDITOR.replace('rumusan_masalah_ta');
+    CKEDITOR.replace('metodologi_ta');
+    CKEDITOR.replace('penelitian_ta');
+    CKEDITOR.replace('komentar_kriteria');
 </script>
+
+@stack('script')

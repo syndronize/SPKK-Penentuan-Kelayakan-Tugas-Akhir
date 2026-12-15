@@ -25,7 +25,15 @@ class CreateTbTaTable extends Migration
             $table->text('metodologi_ta');
             $table->text('matakuliah_ta');
             $table->text('penelitian_ta');
-            $table->double('ipk_ta');
+            $table->enum('kategori_ta',['Artificial Intellegence','Networking','IT Support','Programming','Information System & Software Engineering']);
+            $table->double('ip1_ta')->nullable();
+            $table->double('ip2_ta')->nullable();
+            $table->double('ip3_ta')->nullable();
+            $table->double('ip4_ta')->nullable();
+            $table->double('ip5_ta')->nullable();
+            $table->double('ip6_ta')->nullable();
+            $table->double('ip7_ta')->nullable();
+            $table->double('ip_rata_ta')->nullable();
         });
     }
 

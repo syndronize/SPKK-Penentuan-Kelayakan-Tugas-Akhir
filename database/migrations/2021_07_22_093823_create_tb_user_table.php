@@ -17,12 +17,13 @@ class CreateTbUserTable extends Migration
             $table->id('id_user');
             $table->string('nama_user');
             $table->string('username_user')->unique();
-            $table->enum('level_user',['dosen_kbk','mahasiswa','admin']);
+            $table->enum('level_user', ['dosen_kbk', 'dosen', 'mahasiswa', 'admin']);
             $table->string('nohp_user');
             $table->string('password_user');
             $table->string('kelas_user')->nullable();
+            $table->enum('kategori_dosen_user', ['Artificial Intellegence', 'Networking', 'IT Support', 'Programming', 'Information System & Software Engineering'])->nullable();
+            $table->enum('verified_user', ['Verified', 'Disverified'])->default('Disverified');
             $table->string('alamat_user');
-
         });
     }
 

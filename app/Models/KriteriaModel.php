@@ -17,7 +17,7 @@ class KriteriaModel extends Model
         'sasaran_kriteria',
         'metodologi_kriteria',
         'kemiripan_kriteria',
-        'ipk_kriteria',
+        'ip_rata_kriteria',
         'nilai_final_kriteria',
     ];
 }

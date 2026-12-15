@@ -16,9 +16,9 @@ class SudahLogin
      */
     public function handle(Request $request, Closure $next)
     {
-        if(session()->has('id_user')){
+        if (session()->has('id_user')) {
             return $next($request);
-        }else{
+        } else {
             return redirect("/")->with("pesan", "Anda Belum Login");
         }
     }

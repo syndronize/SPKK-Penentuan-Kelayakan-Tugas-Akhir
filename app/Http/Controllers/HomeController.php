@@ -13,6 +13,14 @@ class HomeController extends Controller
 {
     public function count()
     {
+        // cari jumlah ta
+        $jumlah_ta = DB::table('tb_kriteria_wp')
+                        ->groupBy('tb_kriteria_wp.id_ta')
+                        ->get();
+
+        // dd($jumlah_ta);
+
+
         $count = DB::table('tb_user')->where('level_user','mahasiswa')->count();
         $countta = DB::table('tb_ta')->count();
 
